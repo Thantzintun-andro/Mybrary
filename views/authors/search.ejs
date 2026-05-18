@@ -1,0 +1,13 @@
+<h2>Search</h2>
+<form action="/authors/search" method="GET">
+    <input type="text" name="name" placeholder="Search by name" value="<%= typeof searchOption != 'undefined' ? searchOption.name : '' %>"  >
+    <button type="submit">Search</button>
+</form>
+
+<br>
+
+<% authors.forEach(author => { %>
+    <div>
+        <h3><%= author.name %></h3>
+   </div>
+<%}) %>
